@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .card {
+    width: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  p {
+    margin: 8px 0;
+    font-size: 14px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h2>Candidate Info</h2>
+
+  <p id="name"></p>
+  <p id="username"></p>
+  <p id="password"></p>
+  <p id="qualification"></p>
+</div>
+
+<script>
+  document.getElementById("name").innerText =
+    "Name: " + localStorage.getItem("name");
+
+  document.getElementById("username").innerText =
+    "Username: " + localStorage.getItem("username");
+
+  document.getElementById("password").innerText =
+    "Password: " + localStorage.getItem("password");
+
+  document.getElementById("qualification").innerText =
+    "Qualification: " + localStorage.getItem("qualification");
+</script>
+
+</body>
+</html>
